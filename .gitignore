@@ -1,0 +1,25 @@
+node_modules/
+.env
+.env.local
+.env.*
+*.log
+logs/
+
+# Runtime data - do NOT commit
+data/
+!data/.gitkeep
+
+# Interview & personal notes - do NOT commit
+INTERVIEW*.md
+interview*.md
+*interview*.md
+notes/
+private/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

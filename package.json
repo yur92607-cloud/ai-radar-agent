@@ -1,0 +1,28 @@
+{
+  "name": "ai-radar-agent",
+  "version": "1.0.0",
+  "description": "A production-grade AIGC Intelligence Radar Agent, designed with Planning / Reflection / Memory.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "dry-run": "node src/main.js --dry-run",
+    "eval": "node tests/eval_reflection.js",
+    "demo": "node src/main.js --dry-run --mock"
+  },
+  "keywords": [
+    "agent",
+    "aigc",
+    "langgraph",
+    "planning-reflection-memory",
+    "product-intelligence",
+    "llm"
+  ],
+  "author": "Yu Rui",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
